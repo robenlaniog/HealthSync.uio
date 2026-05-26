@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthSync | Plan Feedback</title>
+
+    <link rel="stylesheet" href="Css/feedback.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="img/HSlogo.png" class="logo" alt="HealthSync Logo">
+        <div class="nav-wrapper">
+            <nav class="main-nav">
+                <a href="landing.html">Home</a>
+                <a href="plans.html" class="active">Plans</a>
+                <a href="contact.html">Contact</a>
+                <a href="about.html">About Us</a>
+            </nav>
+            <nav class="myaccount">
+                <a href="#" id="account-btn" class="nav-auth-btn account-btn">&#128100; My Account</a>
+                <a href="#" id="logout-btn" class="nav-auth-btn logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Plan Feedback</h1>
+        <p>Help us improve your HealthSync experience by sharing your thoughts on your current health plan.</p>
+    </section>
+
+    <!-- FORM -->
+    <div class="form-wrapper">
+        <div class="form-card">
+
+            <!-- SECTION 1: Member Info -->
+            <p class="section-label">Step 1</p>
+            <p class="section-title">Member Information</p>
+
+            <div class="row-2">
+                <div class="field">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Juan dela Cruz">
+                </div>
+                <div class="field">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="juan@email.com">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Member ID (optional)</label>
+                <input type="text" placeholder="e.g. HS-2025-00123">
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- SECTION 2: Plan Selection -->
+            <p class="section-label">Step 2</p>
+            <p class="section-title">Your Current Plan</p>
+
+            <div class="plan-select-grid">
+
+                <label class="plan-option">
+                    <input type="radio" name="plan" value="basic">
+                    <div class="plan-tile">
+                        <div class="plan-dot dot-basic"></div>
+                        <span class="plan-name-lbl">Basic</span>
+                        <span class="plan-price-lbl">&#8369;599 / mo</span>
+                    </div>
+                </label>
+
+                <label class="plan-option">
+                    <input type="radio" name="plan" value="standard">
+                    <div class="plan-tile">
+                        <div class="plan-dot dot-standard"></div>
+                        <span class="plan-name-lbl">Standard</span>
+                        <span class="plan-price-lbl">&#8369;1,099 / mo</span>
+                    </div>
+                </label>
+
+                <label class="plan-option">
+                    <input type="radio" name="plan" value="premium">
+                    <div class="plan-tile">
+                        <div class="plan-dot dot-premium"></div>
+                        <span class="plan-name-lbl">Premium</span>
+                        <span class="plan-price-lbl">&#8369;1,799 / mo</span>
+                    </div>
+                </label>
+
+                <label class="plan-option">
+                    <input type="radio" name="plan" value="elite">
+                    <div class="plan-tile">
+                        <div class="plan-dot dot-elite"></div>
+                        <span class="plan-name-lbl">Elite</span>
+                        <span class="plan-price-lbl">&#8369;2,999 / mo</span>
+                    </div>
+                </label>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- SECTION 3: Overall Rating -->
+            <p class="section-label">Step 3</p>
+            <p class="section-title">Overall Satisfaction</p>
+
+            <div class="field">
+                <label>How satisfied are you with your plan overall?</label>
+                <div class="star-row" id="starRow">
+                    <button class="star-btn" data-val="1" type="button">&#9733;</button>
+                    <button class="star-btn" data-val="2" type="button">&#9733;</button>
+                    <button class="star-btn" data-val="3" type="button">&#9733;</button>
+                    <button class="star-btn" data-val="4" type="button">&#9733;</button>
+                    <button class="star-btn" data-val="5" type="button">&#9733;</button>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Rate each aspect of your plan</label>
+            </div>
+
+            <table class="aspect-table">
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Poor</th>
+                        <th>Fair</th>
+                        <th>Good</th>
+                        <th>Great</th>
+                        <th>Excellent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Coverage &amp; Benefits</td>
+                        <td><input type="radio" name="r-coverage" value="1"></td>
+                        <td><input type="radio" name="r-coverage" value="2"></td>
+                        <td><input type="radio" name="r-coverage" value="3"></td>
+                        <td><input type="radio" name="r-coverage" value="4"></td>
+                        <td><input type="radio" name="r-coverage" value="5"></td>
+                    </tr>
+                    <tr>
+                        <td>Value for Money</td>
+                        <td><input type="radio" name="r-value" value="1"></td>
+                        <td><input type="radio" name="r-value" value="2"></td>
+                        <td><input type="radio" name="r-value" value="3"></td>
+                        <td><input type="radio" name="r-value" value="4"></td>
+                        <td><input type="radio" name="r-value" value="5"></td>
+                    </tr>
+                    <tr>
+                        <td>Claims Process</td>
+                        <td><input type="radio" name="r-claims" value="1"></td>
+                        <td><input type="radio" name="r-claims" value="2"></td>
+                        <td><input type="radio" name="r-claims" value="3"></td>
+                        <td><input type="radio" name="r-claims" value="4"></td>
+                        <td><input type="radio" name="r-claims" value="5"></td>
+                    </tr>
+                    <tr>
+                        <td>Customer Support</td>
+                        <td><input type="radio" name="r-support" value="1"></td>
+                        <td><input type="radio" name="r-support" value="2"></td>
+                        <td><input type="radio" name="r-support" value="3"></td>
+                        <td><input type="radio" name="r-support" value="4"></td>
+                        <td><input type="radio" name="r-support" value="5"></td>
+                    </tr>
+                    <tr>
+                        <td>Teleconsultation</td>
+                        <td><input type="radio" name="r-tele" value="1"></td>
+                        <td><input type="radio" name="r-tele" value="2"></td>
+                        <td><input type="radio" name="r-tele" value="3"></td>
+                        <td><input type="radio" name="r-tele" value="4"></td>
+                        <td><input type="radio" name="r-tele" value="5"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="divider"></div>
+
+            <!-- SECTION 4: Plan Details -->
+            <p class="section-label">Step 4</p>
+            <p class="section-title">Plan Details</p>
+
+            <div class="field">
+                <label>What benefits do you use most? (select all that apply)</label>
+                <div class="checkbox-grid">
+                    <label class="check-item"><input type="checkbox"> Inpatient / Outpatient Coverage</label>
+                    <label class="check-item"><input type="checkbox"> Prescription Medicines</label>
+                    <label class="check-item"><input type="checkbox"> 24/7 Teleconsultation</label>
+                    <label class="check-item"><input type="checkbox"> Dental &amp; Vision Care</label>
+                    <label class="check-item"><input type="checkbox"> Emergency Room Coverage</label>
+                    <label class="check-item"><input type="checkbox"> Annual Physical Exam</label>
+                    <label class="check-item"><input type="checkbox"> Maternity Coverage</label>
+                    <label class="check-item"><input type="checkbox"> International Coverage</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Are you considering upgrading your plan?</label>
+                <select>
+                    <option value="">Select an answer...</option>
+                    <option>Yes, I plan to upgrade soon</option>
+                    <option>Maybe — I need more information first</option>
+                    <option>No, my current plan is sufficient</option>
+                    <option>No, I am thinking of downgrading</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>What could we improve? (optional)</label>
+                <textarea placeholder="Share any concerns, suggestions, or feature requests about your plan, coverage, claims process, or support..."></textarea>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- SECTION 5: Recommendation -->
+            <p class="section-label">Step 5</p>
+            <p class="section-title">Recommendation</p>
+
+            <div class="field">
+                <label>Would you recommend HealthSync to a friend or family member?</label>
+                <div class="toggle-group" id="recGroup">
+                    <button class="toggle-btn" type="button">&#128077; Yes</button>
+                    <button class="toggle-btn" type="button">Maybe</button>
+                    <button class="toggle-btn" type="button">&#128078; No</button>
+                  </div>
+            </div>
+
+            <!-- SUBMIT -->
+            <button class="submit-btn" type="button" id="submit-btn">Submit Feedback</button>
+            <p class="privacy-note">&#128274; Your feedback is private and securely stored.</p>
+
+            <!-- SUCCESS MESSAGE -->
+            <div class="success-card" id="successCard">
+                <h3>&#9989; Thank you for your feedback!</h3>
+                <p>We appreciate your time. Your input helps us improve your HealthSync experience.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        &#169; 2026 HealthSync Inc. | All Rights Reserved
+    </footer>
+
+    <script src="Js/auth.js"></script>
+    <script src="Js/feedback.js"></script>
+
+</body>
+</html>

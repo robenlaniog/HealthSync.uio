@@ -1,0 +1,598 @@
+/* ── GLOBAL RESET & BASE ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #c6e3fb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── HEADER ── */
+header {
+    width: 100%;
+    min-height: 55px;
+    padding: 13px 8%;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 280px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.nav-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    gap: 25px;
+}
+
+.main-nav {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: 600;
+    font-size: 18px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.main-nav a:hover {
+    color: #42a5f5;
+    border-bottom: 2px solid #42a5f5;
+    transform: translateY(-2px);
+}
+
+.main-nav a.active {
+    color: #42a5f5;
+    border-bottom: 2px solid #42a5f5;
+}
+
+.myaccount {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 15px;
+    padding-left: 15px;
+    border-left: 1px solid #ddd;
+    flex-shrink: 0;
+}
+
+/* ── AUTH BUTTONS ── */
+.nav-auth-btn {
+    padding: 8px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    height: 42px;
+}
+
+.account-btn { 
+    background: #1565c0; 
+    color: white; 
+}
+
+.account-btn:hover { 
+    background: #0d47a1; 
+    transform: translateY(-2px); 
+}
+
+.logout-btn { 
+    color: #d32f2f; 
+    border: 2px solid #d32f2f; 
+    background: transparent; 
+}
+
+.logout-btn:hover { 
+    background: #d32f2f; 
+    color: white; 
+}
+
+/* ── HERO ── */
+.hero {
+    background: #0b5ed7;
+    text-align: center;
+    padding: 55px 8% 45px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.7;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+/* ── FORM WRAPPER ── */
+.form-wrapper {
+    max-width: 860px;
+    margin: 50px auto 60px;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.form-card {
+    background: white;
+    border-radius: 24px;
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.5);
+    padding: 50px 55px;
+}
+
+/* ── SECTION LABELS ── */
+.section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+/* ── FORM GRID ── */
+.row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.field input,
+.field select,
+.field textarea {
+    padding: 13px 16px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: sans-serif;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+    background: #fafafa;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+    background: white;
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* ── PLAN SELECT CARDS ── */
+.plan-select-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.plan-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.plan-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.plan-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 16px 10px;
+    border: 2px solid #e5e7eb;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.25s;
+    background: #fafafa;
+}
+
+.plan-tile:hover {
+    border-color: #93c5fd;
+    background: #eff6ff;
+}
+
+.plan-option input:checked + .plan-tile {
+    border-color: #2563eb;
+    background: #eff6ff;
+    box-shadow: 0 4px 14px rgba(37,99,235,0.18);
+}
+
+.plan-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot-basic    { 
+    background: #16a34a; 
+}
+
+.dot-standard { 
+    background: #2563eb; 
+}
+
+.dot-premium  { 
+    background: #9333ea; 
+}
+
+.dot-elite    { 
+    background: #d97706;
+}
+
+.plan-name-lbl {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.plan-price-lbl {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* ── STAR RATING ── */
+.star-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.star-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 34px;
+    color: #d1d5db;
+    transition: color 0.2s, transform 0.15s;
+    line-height: 1;
+    padding: 0;
+}
+
+.star-btn:hover,
+.star-btn.active {
+    color: #f59e0b;
+    transform: scale(1.15);
+}
+
+/* ── ASPECT RATINGS TABLE ── */
+.aspect-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.aspect-table thead th {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9ca3af;
+    padding: 0 0 10px;
+}
+
+.aspect-table thead th:first-child {
+    text-align: left;
+}
+
+.aspect-table tbody tr {
+    border-top: 1px solid #f3f4f6;
+}
+
+.aspect-table tbody td {
+    padding: 11px 0;
+    text-align: center;
+}
+
+.aspect-table tbody td:first-child {
+    text-align: left;
+    font-weight: 500;
+    color: #374151;
+}
+
+.aspect-table input[type="radio"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* ── CHECKBOXES ── */
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #374151;
+    cursor: pointer;
+}
+
+.check-item input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* ── TOGGLE BUTTONS ── */
+.toggle-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 11px;
+    border: 2px solid #e5e7eb;
+    border-radius: 50px;
+    background: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #374151;
+    transition: all 0.25s;
+}
+
+.toggle-btn:hover {
+    border-color: #93c5fd;
+    color: #2563eb;
+}
+
+.toggle-btn.selected {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+/* ── DIVIDER ── */
+.divider {
+    height: 1px;
+    background: #f3f4f6;
+    margin: 28px 0;
+}
+
+/* ── SUBMIT BUTTON ── */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 8px;
+}
+
+.submit-btn:hover {
+    background: #0d47a1;
+    transform: translateY(-2px);
+}
+
+.privacy-note {
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 12px;
+}
+
+/* ── SUCCESS CARD ── */
+.success-card {
+    display: none;
+    background: #f0fdf4;
+    border: 2px solid #86efac;
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.success-card.show {
+    display: block;
+}
+
+.success-card h3 {
+    font-size: 20px;
+    color: #15803d;
+    margin-bottom: 8px;
+}
+
+.success-card p {
+    font-size: 14px;
+    color: #166534;
+}
+
+/* ── FOOTER ── */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 12.5px;
+    width: 100%;
+    margin-top: auto;
+}
+
+/* ── RESPONSIVE: TABLET / LAPTOP ── */
+@media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 15px 5%;
+        position: static;
+    }
+
+    .nav-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 0;
+    }
+
+    .myaccount {
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .plan-select-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-card {
+        padding: 40px 35px;
+    }
+}
+
+/* ── RESPONSIVE: TABLET PORTRAIT ── */
+@media (max-width: 767px) {
+    .logo { 
+        width: 220px;
+    }
+
+    .main-nav a { 
+        font-size: 16px; 
+    }
+
+    .hero h1 { 
+        font-size: 28px; 
+    }
+    .hero p  { 
+        font-size: 15px; 
+    }
+
+    .form-card { 
+        padding: 30px 22px; 
+    }
+
+    .row-2 { 
+        grid-template-columns: 1fr; 
+    }
+
+    .checkbox-grid { 
+        grid-template-columns: 1fr; 
+    }
+
+    .aspect-table thead th:not(:first-child) { 
+        font-size: 10px; 
+    }
+}
+
+/* ── RESPONSIVE: SMALL MOBILE ── */
+@media (max-width: 480px) {
+    header { 
+        padding: 12px 4%; 
+    }
+
+    .logo { 
+        width: 180px; 
+    }
+
+    .main-nav { 
+        gap: 14px; 
+    }
+
+    .main-nav a { 
+        font-size: 14px; 
+    }
+
+    .nav-auth-btn {
+        font-size: 12px;
+        padding: 6px 12px;
+        height: 36px;
+    }
+
+    .plan-select-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    .form-card {
+        padding: 24px 16px;
+        border-radius: 18px;
+    }
+
+    .toggle-group { flex-direction: column; }
+}
